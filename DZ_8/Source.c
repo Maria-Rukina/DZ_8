@@ -9,11 +9,11 @@ void main()
 	setlocale(LC_ALL, "Rus");
 	
 	int a, n, r = 1;
-	printf("Введите значения a и n через пробел: ");
+	printf("Р’РІРµРґРёС‚Рµ Р·РЅР°С‡РµРЅРёСЏ a Рё n С‡РµСЂРµР· РїСЂРѕР±РµР»: ");
 	scanf("%d %d", &a, &n);
 	for (int i = 0; i <= n + 1; i++) 
 	{
 		r *= (a + i);
 	}
-	printf("Результат: %d\n", r);
+	printf("Р РµР·СѓР»СЊС‚Р°С‚: %d\n", r);
 }
